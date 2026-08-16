@@ -1,0 +1,355 @@
+/* ===== إعدادات عامة ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --blue: #1439d6;
+  --blue-hover: #3a56db;
+  --card-border: #061132;
+  --green: #7cfc00;
+  --heading: #404040;
+  --heading-main: #111111;
+  --text: #3f3f3f;
+  --footer-bg: #f0f0f0;
+}
+
+body {
+  font-family: "Times New Roman", Times, serif;
+  background-color: #ffffff;
+  color: var(--text);
+  line-height: 1.65;
+}
+
+/* ===== الهيدر ===== */
+.site-header {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ===== اللوجو ===== */
+.logo {
+  display: inline-block;
+  line-height: 0;
+}
+
+.logo img {
+  display: block;
+  width: 200px;
+  height: auto;
+}
+
+.footer-logo {
+  margin-bottom: 22px;
+}
+
+.footer-logo img {
+  width: 200px;
+}
+
+.menu-btn {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 21px;
+  cursor: pointer;
+}
+
+.menu-btn span {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background-color: #333333;
+}
+
+/* ===== الحاوية الرئيسية ===== */
+.container {
+  max-width: 705px;
+  margin: 0 auto;
+  padding: 45px 0 70px;
+}
+
+/* ===== العنوان الرئيسي والمقدمة ===== */
+.page-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--heading);
+  text-align: center;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+.lead {
+  font-size: 16px;
+  color: var(--text);
+  text-align: justify;
+  line-height: 1.65;
+  margin-bottom: 45px;
+}
+
+/* ===== بطاقات التنقل ===== */
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 28px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  background-color: var(--blue);
+  border: 2px solid var(--card-border);
+  border-radius: 8px;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 17px 18px;
+  transition: background-color 0.2s ease;
+}
+
+.card:hover {
+  background-color: var(--blue-hover);
+}
+
+.card:hover .card-ad {
+  background-color: var(--blue-hover);
+}
+
+.card:hover .card-text {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.card-start {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.card-num {
+  color: var(--green);
+  font-size: 23px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.card-text {
+  font-size: 23px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.card-ad {
+  display: inline-block;
+  background-color: var(--blue);
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  font-size: 10px;
+  line-height: 1.2;
+  padding: 1px 3px;
+  border-radius: 2px;
+  font-weight: normal;
+}
+
+/* سهم مرسوم بالكامل بـ CSS: خط أفقي + رأس مثلث */
+.card-arrow {
+  position: relative;
+  flex: 0 0 auto;
+  width: 26px;
+  height: 18px;
+}
+
+.card-arrow::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #ffffff;
+  border-radius: 2px;
+  transform: translateY(-50%);
+}
+
+.card-arrow::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 1px;
+  width: 10px;
+  height: 10px;
+  border-top: 3px solid #ffffff;
+  border-right: 3px solid #ffffff;
+  border-radius: 2px;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+/* ===== المقال ===== */
+.article h1.article-title {
+  font-size: 24px;
+  font-weight: normal;
+  color: var(--heading);
+  text-align: left;
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+
+.article h2 {
+  font-size: 21px;
+  font-weight: bold;
+  color: var(--heading-main);
+  text-align: left;
+  line-height: 1.5;
+  margin: 35px 0 14px;
+}
+
+.article h3 {
+  font-size: 18px;
+  font-weight: normal;
+  color: var(--heading);
+  text-align: left;
+  line-height: 1.5;
+  margin: 28px 0 10px;
+}
+
+.article p {
+  font-size: 16px;
+  color: var(--text);
+  text-align: justify;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.article ol,
+.article ul {
+  font-size: 16px;
+  color: var(--text);
+  line-height: 1.6;
+  padding-left: 25px;
+  margin-bottom: 22px;
+}
+
+.article li {
+  margin-bottom: 4px;
+}
+
+.article ul {
+  list-style-type: disc;
+}
+
+.article ol {
+  list-style-type: decimal;
+}
+
+/* ===== الفوتر ===== */
+.site-footer {
+  background-color: var(--footer-bg);
+  padding: 32px 20px 26px;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.disclaimer {
+  max-width: 1000px;
+  margin: 0 auto 26px;
+  font-size: 17px;
+  color: #333333;
+  line-height: 1.55;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 34px;
+  max-width: 1000px;
+  margin: 0 auto 14px;
+}
+
+.footer-links a {
+  font-size: 14px;
+  font-weight: bold;
+  color: #111111;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.copyright {
+  max-width: 1000px;
+  margin: 0 auto;
+  font-size: 16px;
+  color: #333333;
+}
+
+/* ===== الشاشات الصغيرة ===== */
+@media (max-width: 760px) {
+  .site-header {
+    padding: 20px 25px;
+  }
+
+  .container {
+    max-width: none;
+    margin: 0 25px;
+  }
+
+  .site-footer {
+    padding: 28px 25px 22px;
+  }
+
+  .article ol,
+  .article ul {
+    padding-left: 22px;
+  }
+}
+
+@media (max-width: 600px) {
+  .logo img {
+    width: 150px;
+  }
+
+  .footer-logo img {
+    width: 150px;
+  }
+
+  .page-title {
+    font-size: 18px;
+  }
+
+  .card {
+    padding: 16px 14px;
+  }
+
+  .card-text {
+    font-size: 16px;
+  }
+
+  .article-title {
+    font-size: 19px;
+  }
+
+  .article h2 {
+    font-size: 18px;
+  }
+
+  .article h3 {
+    font-size: 16px;
+  }
+
+  .footer-links {
+    gap: 18px;
+  }
+}
